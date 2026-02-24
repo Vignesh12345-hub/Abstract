@@ -60,5 +60,6 @@ namespace Abstractclass
             bullet.Move();
             bullet.Refuel();
         }
+        Console.Readkey();
     }
 }
